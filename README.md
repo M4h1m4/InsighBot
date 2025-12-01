@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="LOGO.png" width="200"/>
+</p>
+
+
 🎯 InsightBot: Multi-Agent Research Assistant
 
 
