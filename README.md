@@ -1,5 +1,7 @@
 🎯 InsightBot: Multi-Agent Research Assistant
 
+
+
 A sequential AI agent system built with Google ADK & Gemini 2.5
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
